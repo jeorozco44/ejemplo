@@ -1,5 +1,46 @@
+# Visual Studio
 .vs/
-bin/
-obj/
 *.user
 *.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# ASP.NET Core secrets
+secrets.json
+
+# Configuration local
+appsettings.Development.json
+
+# Entity Framework
+*.dbmdl
+
+# SQL Server LocalDB
+*.mdf
+*.ldf
+
+# Publish output
+publish/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Git
+.git/
